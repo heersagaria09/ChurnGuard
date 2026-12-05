@@ -40,11 +40,11 @@ ChurnGuard/
 ├── dataset/
 │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ├── images/
-│   ├── confusion_matrix_logistic_regression.png
-│   ├── confusion_matrix_random_forest.png
-│   ├── feature_importance.png
+│   ├── confusion_matrix_logistic_regression.webp
+│   ├── confusion_matrix_random_forest.webp
+│   ├── feature_importance.webp
 │   ├── final_model_selection.png
-│   └── roc_curve_comparison.png
+│   └── roc_curve_comparison.webp
 ├── notebooks/
 │   └── ChurnGuard_Analysis.ipynb
 ├── src/
@@ -88,21 +88,21 @@ The following results are from the model comparison in the notebook:
 
 ### 🧮 Confusion Matrix — Logistic Regression
 
-![Logistic Regression confusion matrix](images/confusion_matrix_logistic_regression.png)
+![Logistic Regression confusion matrix](images/confusion_matrix_logistic_regression.webp)
 
 ### 🌲 Confusion Matrix — Random Forest
 
-![Random Forest confusion matrix](images/confusion_matrix_random_forest.png)
+![Random Forest confusion matrix](images/confusion_matrix_random_forest.webp)
 
 ### 📉 ROC Curve Comparison
 
-![ROC curve comparison](images/roc_curve_comparison.png)
+![ROC curve comparison](images/roc_curve_comparison.webp)
 
 ## ⭐ Feature Importance
 
 The Random Forest feature-importance analysis ranked `TotalCharges`, `tenure`, and `MonthlyCharges` among the leading features, followed by contract type and service-related features.
 
-![Random Forest feature importance](images/feature_importance.png)
+![Random Forest feature importance](images/feature_importance.webp)
 
 Feature importance describes how the trained model used features for prediction; it does not establish that a feature causes churn.
 
