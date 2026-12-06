@@ -175,10 +175,4 @@ Machine Learning & Data Analytics Enthusiast
 
 ---
 
-## Contributors
-
-- **Heer Sagaria** — [@heersagaria09](https://github.com/heersagaria09)
-
----
-
 **Project Category:** Data Analytics | Machine Learning | Python | Scikit-learn
