@@ -153,6 +153,20 @@ Based on the exploratory findings:
 
 5. Open `notebooks/ChurnGuard_Analysis.ipynb` and run the notebook cells.
 
+### Run the interactive app
+
+Install the requirements and launch the Streamlit app from the repository root:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+To publish it with [Streamlit Community Cloud](https://share.streamlit.io/), create a
+new app from this repository's `main` branch and set the main file path to `app.py`.
+The app trains the selected Logistic Regression pipeline from the included dataset
+when it starts.
+
 ## 🎓 Key Learnings
 
 - Cleaning and exploring real-world tabular data
